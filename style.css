@@ -1,0 +1,36 @@
+h1{
+    color: red;
+}
+h2{
+    color: rgb(56, 215, 56);
+    font-style: italic;
+}
+span{
+    background-color: yellow;
+    font-weight: bold;
+}
+#italics{
+    font-style: italic;
+    text-decoration: underline;
+}
+.main{
+    color: brown;
+    letter-spacing: 5px;
+}
+h3{
+    color: brown;
+    font-weight: 300;
+}
+#p1{
+    font-size: x-small;
+    color: brown;
+}
+#p2{
+    color: brown;
+    font-style: italic;
+}
+a{
+    background-color: yellow;
+    color: brown;
+    text-decoration: none;
+}
